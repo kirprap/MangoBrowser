@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+}
+.controls {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  background: #eee;
+  align-items: center;
+}
+
+

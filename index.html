@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mango Browser</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      font-family: system-ui, -apple-system, sans-serif;
+    }
+    
+    .controls {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      gap: 8px;
+      padding: 10px;
+      background: #f5f5f5;
+      border-bottom: 1px solid #ddd;
+      z-index: 1000;
+    }
+    
+    .controls button {
+      padding: 8px 12px;
+      background: #007bff;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 14px;
+      min-width: 40px;
+    }
+    
+    .controls button:hover {
+      background: #0056b3;
+    }
+    
+    #urlInput {
+      flex: 1;
+      padding: 8px 12px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 14px;
+    }
+    
+    #webview {
+      width: 100%;
+      height: calc(100vh - 50px);
+      margin-top: 50px;
+      border: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="controls">
+    <button id="backBtn">←</button>
+    <button id="forwardBtn">→</button>
+    <button id="reloadBtn">⟳</button>
+    <input id="urlInput" type="text" placeholder="Enter URL" value="https://www.google.com" />
+    <button id="goBtn">Go</button>
+  </div>
+  
+  <webview id="webview" src="https://www.google.com"></webview>
+  
+  <script type="module" src="/src/renderer.ts"></script>
+</body>
+</html>
